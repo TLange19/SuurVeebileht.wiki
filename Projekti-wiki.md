@@ -11,4 +11,4 @@ Tiimivaheline tööjaotus oli enamjaolt võrdne. Kõik tegid kaks vahelehte, com
 * Õppisime merge conflicte lahendama. 
 * Probleemiks oli viitamine ehk kuidas veebilehel korrektselt viidata.
 * Pidin tegema repost klooni, sest ma olin branch masteril, aga näitas, et ühtegi commiti pole tehtud. Proovisin erinevaid käsklusi, et see töötaks, aga tegin lõpuks uue kausta (Anette). 
-* Erinevad validaatorid annavad eri erroreid ja osad ei loe UTF-8 kodeeringut. 
+* Erinevad validaatorid annavad eri erroreid, osad ei loe UTF-8 kodeeringut. 
